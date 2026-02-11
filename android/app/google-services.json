@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "828833319034",
+    "project_id": "alertshield-2ef6d",
+    "storage_bucket": "alertshield-2ef6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828833319034:android:14bb75e69af4bb61c813c3",
+        "android_client_info": {
+          "package_name": "com.example.alertshield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBz_QTp9tgtnrq4UmdehZsQTPc1WtjGVkg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
